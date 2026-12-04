@@ -1,7 +1,15 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Mozilla+Headline&weight=500&size=40&letterSpacing=0.1rem&pause=1000&color=76B7C5&background=FFFFFF00&center=true&vCenter=true&width=1100&height=80&lines=Software+Engineer)](https://git.io/typing-svg)
 
 # 💫 About Me:
-Hi, I'm Yunus. I'm a full stack developer interested in web and mobile applications. I develop scalable web applications using React, Next.js, and Node.js, and mobile applications with React Native and Swift.<br>
+Hi, I'm Yunus. I'm a Full Stack AI Engineer focused on developing AI-powered systems, scalable web applications, and mobile applications.
+
+I have hands-on experience in LLM/VLM integration, prompt engineering, multimodal AI, OCR, structured outputs, and AI evaluation pipelines.
+
+I build end-to-end software solutions using Python, TypeScript, React, Next.js, Node.js, React Native, Swift, PostgreSQL, and Cloudflare.
+
+I'm actively working with LangChain and LangGraph, focusing on LLM-based agents, agentic workflows, and LLM orchestration.
+
+I'm currently pursuing a Master's degree in Information Systems Engineering at Sakarya University.<br>
 <br/>
 
 
@@ -17,6 +25,16 @@ Hi, I'm Yunus. I'm a full stack developer interested in web and mobile applicati
 <br/>
 
 # Languages and Tools:
+
+### 🧠 Agentic AI & LLM Frameworks
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)](https://www.langchain.com/langgraph)
+![LLM Agents](https://img.shields.io/badge/LLM_Agents-2563EB?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge)
+![LLM Orchestration](https://img.shields.io/badge/LLM_Orchestration-0891B2?style=for-the-badge)
+![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-475569?style=for-the-badge)
 
 
 ### 🎨 Frontend Geliştirme
@@ -108,10 +126,7 @@ Hi, I'm Yunus. I'm a full stack developer interested in web and mobile applicati
 
 
 
-  
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yunuskupucu&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-</div>
+
 
 
 ---
